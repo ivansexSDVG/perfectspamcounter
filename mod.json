@@ -1,12 +1,13 @@
-{"geode": "6.0.0",
-"gd": {
-    "win": "2.2091",
-    "android": "2.2091",
-    "mac": "2.2091",
-    "ios": "2.2091"
-},
+{
+    "geode": "6.0.0",
+    "gd": {
+        "win": "2.2091",
+        "android": "2.2091",
+        "mac": "2.2091",
+        "ios": "2.2091"
+    },
     "id": "ivansex.perfect-cps",
-    "name": "Perfect CPS"
+    "name": "Perfect CPS",
     "version": "v1.0.0",
     "developer": "ivansex",
     "description": "Shows the perfect click-spam CPS for your current FPS (FPS / frames per click).",
@@ -28,8 +29,7 @@
             "description": "Smallest spam spacing to show (2 = click every 2 frames).",
             "default": 2,
             "min": 1,
-            "max": 10,
-            "control": { "slider": true, "input": true }
+            "max": 10
         },
         "max-frames": {
             "type": "int",
@@ -37,8 +37,7 @@
             "description": "Largest spam spacing to show.",
             "default": 6,
             "min": 1,
-            "max": 20,
-            "control": { "slider": true, "input": true }
+            "max": 20
         },
         "show-fps": {
             "type": "bool",
@@ -50,32 +49,28 @@
             "name": "Scale",
             "default": 0.4,
             "min": 0.1,
-            "max": 1.5,
-            "control": { "slider": true, "input": true }
+            "max": 1.5
         },
         "opacity": {
             "type": "int",
             "name": "Opacity",
             "default": 200,
             "min": 20,
-            "max": 255,
-            "control": { "slider": true, "input": true }
+            "max": 255
         },
         "pos-x": {
             "type": "float",
             "name": "X offset from left",
             "default": 8.0,
             "min": 0.0,
-            "max": 600.0,
-            "control": { "input": true }
+            "max": 600.0
         },
         "pos-y": {
             "type": "float",
             "name": "Y offset from top",
             "default": 130.0,
             "min": 0.0,
-            "max": 320.0,
-            "control": { "input": true }
+            "max": 320.0
         }
     }
 }
